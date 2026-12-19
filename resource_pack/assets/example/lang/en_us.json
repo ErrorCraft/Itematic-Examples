@@ -6,5 +6,6 @@
   "item.example.super_carrot": "Super Carrot",
   "item.example.super_carrot.description": "They say carrots are good for your eyes",
   "item.example.super_carrot.message": "Om nom nom nom...",
-  "item.example.wool_chestplate": "Wool Chestplate"
+  "item.example.wool_chestplate": "Wool Chestplate",
+  "item_group.example.example_items": "Example Items"
 }

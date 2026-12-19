@@ -1,20 +1,17 @@
 {
-  "base": {
-    "translation_key": "item.example.amethyst_pickaxe"
+  "display": {
+    "translation_key": "item.example.amethyst_pickaxe",
+    "model": "example:amethyst_pickaxe"
   },
-  "components": {
+  "behavior": {
     "minecraft:damageable": {
       "durability": 200
     },
     "minecraft:enchantable": {
-      "enchantability": 18,
-      "enchantments": "minecraft:pickaxe_enchanting"
-    },
-    "minecraft:forgeable": {
-      "enchantments": "minecraft:pickaxe_forging"
+      "enchantability": 18
     },
     "minecraft:repairable": {
-      "items": "example:repairs_amethyst_tool"
+      "items": "#example:repairs_amethyst_tool"
     },
     "minecraft:stackable": 1,
     "minecraft:tool": {
@@ -36,7 +33,7 @@
         "rules": []
       },
       "attack_speed": 0.3,
-      "damage_per_hit": 2
+      "damage_per_attack": 2
     }
   }
 }

@@ -1,8 +1,9 @@
 {
-  "base": {
-    "translation_key": "item.example.spooky_pumpkin"
+  "display": {
+    "translation_key": "item.example.spooky_pumpkin",
+    "model": "example:spooky_pumpkin"
   },
-  "components": {
+  "behavior": {
     "minecraft:block": {
       "block": "minecraft:jack_o_lantern"
     },
@@ -14,25 +15,25 @@
         {
           "action": {
             "type": "minecraft:spawn_entity",
-            "position": "target",
+            "position": "interacted",
             "entity": {
-              "type": "minecraft:bat"
+              "entity": "minecraft:bat"
             }
           }
         },
         {
           "action": {
             "type": "minecraft:spawn_entity",
-            "position": "target",
+            "position": "interacted",
             "entity": {
-              "type": "minecraft:bat"
+              "entity": "minecraft:bat"
             }
           }
         },
         {
           "action": {
             "type": "minecraft:play_sound",
-            "position": "target",
+            "position": "interacted",
             "sound": "minecraft:entity.witch.celebrate",
             "category": "block",
             "volume": 1,

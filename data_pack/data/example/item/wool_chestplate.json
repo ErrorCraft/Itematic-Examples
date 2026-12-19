@@ -1,11 +1,9 @@
 {
-  "base": {
-    "translation_key": "item.example.wool_chestplate"
+  "display": {
+    "translation_key": "item.example.wool_chestplate",
+    "model": "example:wool_chestplate"
   },
-  "components": {
-    "minecraft:armor": {
-      "material": "example:wool"
-    },
+  "behavior": {
     "minecraft:damageable": {
       "durability": 100
     },
@@ -13,20 +11,26 @@
       "behavior": "minecraft:equip_entity"
     },
     "minecraft:enchantable": {
-      "enchantability": 15,
-      "enchantments": "minecraft:chestplate_enchanting"
+      "enchantability": 15
     },
     "minecraft:equipment": {
+      "asset_id": "example:wool",
       "equip_sound": "minecraft:item.armor.equip_leather",
-      "slot": "chest",
-      "swappable": true
-    },
-    "minecraft:forgeable": {
-      "enchantments": "minecraft:chestplate_forging"
+      "shearing_sound": "minecraft:item.shears.snip",
+      "slot": "chest"
     },
     "minecraft:repairable": {
-      "items": "example:repairs_wool_armor"
+      "items": "#example:repairs_wool_armor"
     },
     "minecraft:stackable": 1
-  }
+  },
+  "attribute_modifiers": [
+    {
+      "id": "minecraft:armor.chestplate",
+      "type": "minecraft:armor",
+      "amount": 3.0,
+      "operation": "add_value",
+      "slot": "chest"
+    }
+  ]
 }

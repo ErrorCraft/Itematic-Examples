@@ -1,10 +1,12 @@
 {
-  "base": {
-    "translation_key": "item.example.blazing_coal"
+  "display": {
+    "translation_key": "item.example.blazing_coal",
+    "model": "example:blazing_coal"
   },
-  "components": {
-    "minecraft:fuel": {
-      "ticks": 4800
+  "behavior": {
+    "minecraft:cooking_fuel": {
+      "burn_time": 4800,
+      "speed_multiplier": "minecraft:cooking/speed_default"
     },
     "minecraft:stackable": 64
   }

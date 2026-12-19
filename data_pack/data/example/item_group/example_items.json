@@ -1,0 +1,9 @@
+{
+  "entries": "example:example_items",
+  "icon": {
+    "id": "example:amethyst_pickaxe"
+  },
+  "name": {
+    "translate": "item_group.example.example_items"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_dye",
+  "dye": "#minecraft:dyes",
+  "result": {
+    "id": "example:sparkling_stick"
+  },
+  "target": "example:sparkling_stick"
+}

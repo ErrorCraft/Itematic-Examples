@@ -1,6 +1,7 @@
 {
-  "base": {
+  "display": {
     "translation_key": "item.example.super_carrot",
+    "model": "example:super_carrot",
     "rarity": "uncommon",
     "tooltip": [
       {
@@ -9,38 +10,49 @@
       }
     ]
   },
-  "components": {
+  "behavior": {
     "minecraft:compostable": {
-      "level_increase_chance": 0.65
+      "layers": "minecraft:compostable/medium"
     },
     "minecraft:consumable": {},
     "minecraft:food": {
       "nutrition": 6,
-      "saturation": 3.6,
-      "effects": [
-        {
-          "effect": {
-            "id": "minecraft:night_vision",
-            "duration": 300
-          }
-        }
-      ]
+      "saturation": 3.6
     },
     "minecraft:stackable": 16,
     "minecraft:useable": {
       "ticks": 32,
-      "animation": "eat"
+      "animation": "eat",
+      "sound": "minecraft:entity.generic.eat",
+      "has_use_particles": true
     }
   },
   "events": {
     "minecraft:eat_item": {
       "action": {
-        "type": "minecraft:run_function",
-        "function": "example:eat_super_carrot",
-        "context": {
-          "entity": "this",
-          "position": "this"
-        }
+        "type": "minecraft:sequence",
+        "handler": "minecraft:passing",
+        "entries": [
+          {
+            "action": {
+              "type": "minecraft:add_status_effects",
+              "effects": [
+                {
+                  "id": "minecraft:night_vision",
+                  "duration": 300
+                }
+              ],
+              "entity": "this"
+            }
+          },
+          {
+            "action": {
+              "type": "minecraft:run_function",
+              "function": "example:eat_super_carrot",
+              "entity": "this"
+            }
+          }
+        ]
       }
     }
   }
